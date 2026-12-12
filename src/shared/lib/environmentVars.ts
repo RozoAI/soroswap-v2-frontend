@@ -10,7 +10,7 @@ import { z } from "zod";
 
 const environmentSchema = z.object({
   NEXT_PUBLIC_ENV: z.enum(["mainnet", "testnet"], {
-    errorMap: () => ({
+    error: () => ({
       message: 'NEXT_PUBLIC_ENV must be either "mainnet" or "testnet"',
     }),
   }),
